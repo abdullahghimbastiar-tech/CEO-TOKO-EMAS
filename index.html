@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Toko Emas Online</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <div class="social-media">
+    <a
+      href="https://wa.me/6281234567890?text=Halo%20saya%20tertarik%20produk%20emas"
+      target="_blank"
+      class="wa"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a
+      href="https://www.instagram.com/ghimbastiar03_?igsh=aXdhcWhkZ3B0bjh3"
+      target="_blank"
+      class="ig"
+    >
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a
+      href="https://www.facebook.com/share/1DAmajaLCF/"
+      target="_blank"
+      class="fb"
+    >
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a
+      href="https://www.tiktok.com/@ghimbastiar03?_r=1&_t=ZS-92tXrhRGkeT"
+      target="_blank"
+      class="tt"
+    >
+      <i class="fab fa-tiktok"></i>
+    </a>
+
+    <a
+      href="https://youtube.com/@abdullahghimbastiar?si=mjcrURFjQWR_gLSI"
+      target="_blank"
+      class="yt"
+    >
+      <i class="fab fa-youtube"></i>
+    </a>
+  </div>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <header class="navbar">
+  <div class="logo">💎 Toko Emas Nusantara</div>
+
+  <nav id="navMenu">
+    <a href="#home" class="active">Home</a>
+    <a href="#produk">Produk</a>
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#lokasi">Lokasi</a>
+    <a href="#keranjang">Keranjang</a>
+  </nav>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+
+    <section id="home" class="hero">
+      <h2>Jual Beli Emas Aman & Terpercaya</h2>
+      <p>Emas murni 24K | Harga Terupdate | Pengiriman Aman</p>
+    </section>
+
+    <section id="produk" class="produk">
+      <h2>Produk Emas</h2>
+
+      <div class="produk-list">
+        <!-- Emas Batangan -->
+        <div class="card">
+          <img
+            src="https://www.logammulia.com/uploads/ngc_master_item/5cdcae8ad442b_20190516072754-1.jpg"
+          />
+          <h3>Emas Batangan 1 Gram</h3>
+          <p>Rp 1.100.000</p>
+          <button onclick="tambahKeranjang('Emas 1 Gram', 1100000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://ecs7.tokopedia.net/img/cache/700/product-1/2019/3/7/29615206/29615206_28512912-7fa5-4b78-9b8e-0b064bfd1164_800_800.jpg"
+          />
+          <h3>Emas Batangan 5 Gram</h3>
+          <p>Rp 5.000.000</p>
+          <button onclick="tambahKeranjang('Emas 5 Gram', 5000000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.tokopedia.net/img/cache/700/product-1/2018/7/6/3201581/3201581_899b5816-8de0-4c39-a5a1-19f5608a9317_984_1024.jpg"
+          />
+          <h3>Emas Batangan 10 Gram</h3>
+          <p>Rp 9.800.000</p>
+          <button onclick="tambahKeranjang('Emas 10 Gram', 9800000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://galeri24.co.id/arjuna/images/2a2f3343eaf42407ca550cad377f038b"
+          />
+          <h3>Emas Batangan 25 Gram</h3>
+          <p>Rp 24.000.000</p>
+          <button onclick="tambahKeranjang('Emas 25 Gram', 24000000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium/MTA-7167906/antam_antam_vac_prees_lm_logam_mulia_-50_g-_full01_luvx075.jpeg"
+          />
+          <h3>Emas Batangan 50 Gram</h3>
+          <p>Rp 48.500.000</p>
+          <button onclick="tambahKeranjang('Emas 50 Gram', 48500000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://galeri24.co.id/_ipx/f_webp/arjuna/images/334d1d8c5c9474a486f88f14fe9fc1bf"
+          />
+          <h3>Emas Batangan 100 Gram</h3>
+          <p>Rp 96.000.000</p>
+          <button onclick="tambahKeranjang('Emas 100 Gram', 96000000)">
+            Tambah
+          </button>
+        </div>
+
+        <!-- Perhiasan -->
+        <div class="card">
+          <img
+            src="https://ubslifestyle.com/wp-content/uploads/2023/02/CC70573_B.jpg"
+          />
+          <h3>Cincin Emas 24K</h3>
+          <p>Rp 3.200.000</p>
+          <button onclick="tambahKeranjang('Cincin Emas 24K', 3200000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://a.1stdibscdn.com/14-karat-white-gold-diamond-bracelet-tcw-714-for-sale-picture-8/12330573/j_71774011564551932031/RL0005416_8_master.jpg?width=768"
+          />
+          <h3>Gelang Emas Wanita</h3>
+          <p>Rp 6.800.000</p>
+          <button onclick="tambahKeranjang('Gelang Emas Wanita', 6800000)">
+            Tambah
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="https://i.ytimg.com/vi/hAty7-qk4KE/maxresdefault.jpg" />
+          <h3>Kalung Emas Premium</h3>
+          <p>Rp 12.500.000</p>
+          <button onclick="tambahKeranjang('Kalung Emas Premium', 12500000)">
+            Tambah
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="keranjang" class="keranjang">
+      <h2>Keranjang Belanja</h2>
+      <ul id="listKeranjang"></ul>
+      <h3>Total: Rp <span id="total">0</span></h3>
+      <button class="checkout">Checkout</button>
+    </section>
+
+    <section id="tentang" class="tentang">
+      <h2>Tentang Kami</h2>
+
+      <div class="tentang-grid">
+        <div class="tentang-box">
+          <h3>Profil Perusahaan</h3>
+          <p>
+            <b>Toko Emas Nusantara</b> adalah platform jual beli emas online
+            yang menyediakan emas batangan dan perhiasan berkualitas tinggi
+            dengan kadar kemurnian terjamin dan harga transparan.
+          </p>
+          <p>
+            Kami hadir untuk memberikan kemudahan berinvestasi emas secara aman,
+            cepat, dan terpercaya bagi seluruh masyarakat Indonesia.
+          </p>
+        </div>
+
+        <div class="tentang-box">
+          <h3>Visi</h3>
+          <p>
+            Menjadi toko emas online terpercaya nomor satu di Indonesia dengan
+            layanan profesional dan sistem transaksi yang aman.
+          </p>
+
+          <h3>Misi</h3>
+          <ul>
+            <li>Menyediakan emas berkualitas dan bersertifikat</li>
+            <li>Memberikan harga emas yang transparan</li>
+            <li>Menjamin keamanan transaksi dan pengiriman</li>
+            <li>Memberikan pelayanan terbaik kepada pelanggan</li>
+          </ul>
+        </div>
+
+        <div class="tentang-box">
+          <h3>Keunggulan Kami</h3>
+          <ul>
+            <li>✔ Emas murni 24K bersertifikat</li>
+            <li>✔ Harga kompetitif & update harian</li>
+            <li>✔ Pengiriman aman & diasuransikan</li>
+            <li>✔ Layanan pelanggan responsif</li>
+            <li>✔ Cocok untuk investasi jangka panjang</li>
+          </ul>
+        </div>
+
+        <div class="tentang-box highlight">
+          <h3>Komitmen Kepercayaan</h3>
+          <p>
+            Kepercayaan pelanggan adalah prioritas utama kami. Setiap transaksi
+            dilindungi dengan sistem keamanan yang ketat serta proses pengecekan
+            kualitas produk sebelum pengiriman.
+          </p>
+          <p>
+            Ribuan pelanggan telah mempercayakan investasi emas mereka kepada
+            Toko Emas Nusantara.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="lokasi" class="lokasi-section">
+      <h2>📍 Lokasi Toko Kami</h2>
+
+      <div class="lokasi-container">
+        <div class="lokasi-info">
+          <h3>Toko Emas Nusantara</h3>
+          <p>
+            <strong>Alamat:</strong><br />
+            Jl. Raya pegantenan, pasar pegantenan
+          </p>
+
+          <p>
+            <strong>Jam Operasional:</strong><br />
+            Senin – Sabtu | 08.00 – 17.00
+          </p>
+
+          <a
+            href="https://www.google.com/maps"
+            target="_blank"
+            class="btn-maps"
+          >
+            Buka di Google Maps
+          </a>
+        </div>
+
+        <div class="lokasi-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3031.654956910158!2d113.48137737356967!3d-7.043022392959068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd9d166b1f99f8b%3A0xa48f50e909807f69!2sPasar%20Pegantenan!5e1!3m2!1sen!2sid!4v1767851112290!5m2!1sen!2sid"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© created By ABDULLAH GHIMBASTIAR AL-HARISI</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

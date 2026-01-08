@@ -1,0 +1,388 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+header {
+  background: gold;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://fianesia.com/wp-content/uploads/2023/03/20210716-ilustrasi-emas-copy.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.produk {
+  padding: 40px;
+}
+
+.produk-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.keranjang {
+  padding: 40px;
+  background: white;
+}
+
+.checkout {
+  background: green;
+  color: white;
+  padding: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: white;
+}
+.tentang,
+.kontak {
+  padding: 50px;
+  background: #fff;
+  margin-top: 20px;
+}
+
+.tentang p {
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+.kontak-box {
+  margin-bottom: 20px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-kontak {
+  display: grid;
+  gap: 10px;
+  max-width: 400px;
+}
+
+.form-kontak input,
+.form-kontak textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form-kontak button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.tentang {
+  padding: 60px;
+  background: #fff;
+}
+
+.tentang h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.tentang-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.tentang-box {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tentang-box h3 {
+  margin-bottom: 10px;
+  color: #b8860b;
+}
+
+.tentang-box ul {
+  margin-left: 20px;
+}
+
+.tentang-box ul li {
+  margin-bottom: 8px;
+}
+
+.highlight {
+  background: linear-gradient(to right, #d4af37, #f9e076);
+}
+.tentang {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.92),
+      rgba(255, 255, 255, 0.92)
+    ),
+    url("https://images.unsplash.com/photo-1585386959984-a4155228f3fa");
+  background-size: cover;
+  background-position: center;
+  padding: 70px 50px;
+}
+.kontak {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 70px 50px;
+}
+
+.kontak h2 {
+  color: gold;
+}
+
+.kontak-box {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+.produk {
+  background: #f7f7f7;
+}
+.lokasi-section {
+  padding: 80px 10%;
+  background: linear-gradient(to right, #111, #222);
+  color: #fff;
+}
+
+.lokasi-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: gold;
+  font-size: 32px;
+}
+
+.lokasi-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.lokasi-info {
+  flex: 1;
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.lokasi-info h3 {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.lokasi-info p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.btn-maps {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: gold;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.btn-maps:hover {
+  background: #ffd700;
+}
+
+.lokasi-map {
+  flex: 1.5;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.lokasi-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border: none;
+}
+.social-media {
+  position: fixed;
+  right: 20px;
+  top: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 999;
+}
+
+.social-media a {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.social-media a:hover {
+  transform: scale(1.15) rotate(5deg);
+}
+
+/* WARNA RESMI SOSMED */
+.wa {
+  background: #25d366;
+}
+.ig {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+.fb {
+  background: #1877f2;
+}
+.tt {
+  background: #000;
+}
+.yt {
+  background: #ff0000;
+}
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: gold;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#navMenu {
+  display: flex;
+  gap: 20px;
+}
+
+#navMenu a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  position: relative;
+}
+
+/* Hover underline */
+#navMenu a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: black;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+#navMenu a:hover::after,
+#navMenu a.active::after {
+  width: 100%;
+}
+
+/* Hamburger */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  #navMenu {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: gold;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    display: none;
+  }
+
+  #navMenu.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
